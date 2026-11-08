@@ -1,5 +1,49 @@
 window.portfolioItems = [
   {
+    "id": "portfolio-1794157294602-rthzdg",
+    "title": "Subtle Stitch cake",
+    "portfolioType": "cake",
+    "displayAsFeature": false,
+    "displayAsHomepageFeature": false,
+    "caption": "Pastel purple to blue fade, with white hibiscu flowers.",
+    "instagram": "",
+    "image": "portfolio-images/1794171354431-portfolio-1794157294602-rthzdg-portfolio-photo.jpg",
+    "visible": true
+  },
+  {
+    "id": "portfolio-1794157211059-7vun6w",
+    "title": "Hoarsening Around",
+    "portfolioType": "cake",
+    "displayAsFeature": false,
+    "displayAsHomepageFeature": false,
+    "caption": "This Raspberry cake filled with buttercream and raspberry jam. Featuring a handmade edible horse topper!",
+    "instagram": "",
+    "image": "portfolio-images/1794157223924-portfolio-1794157211059-7vun6w-portfolio-photo.jpg",
+    "visible": true
+  },
+  {
+    "id": "portfolio-1794157141336-siso7r",
+    "title": "Carrot Cake",
+    "portfolioType": "cake",
+    "displayAsFeature": false,
+    "displayAsHomepageFeature": false,
+    "caption": "Classic Carrot Cake, simple and very delicious.",
+    "instagram": "",
+    "image": "portfolio-images/1794157162186-portfolio-1794157141336-siso7r-portfolio-photo.jpg",
+    "visible": true
+  },
+  {
+    "id": "portfolio-1794156945228-vesarq",
+    "title": "Sheep Cake",
+    "portfolioType": "cake",
+    "displayAsFeature": false,
+    "displayAsHomepageFeature": false,
+    "caption": "This stack of sheep, with sheep cupcakes for a Birthday! Filled with yummy chocolate cake.",
+    "instagram": "",
+    "image": "portfolio-images/1794156976215-portfolio-1794156945228-vesarq-portfolio-photo.jpg",
+    "visible": true
+  },
+  {
     "id": "portfolio-1790279926130-0cgzum",
     "title": "Baby shower cake",
     "portfolioType": "cake",
@@ -85,7 +129,7 @@ window.portfolioItems = [
     "caption": "",
     "instagram": "",
     "image": "portfolio-images/homepage-feature-cake.gif",
-    "visible": false
+    "visible": true
   },
   {
     "id": "portfolio-1788291491819-v55h3v",
