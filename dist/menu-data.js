@@ -810,6 +810,6 @@ window.menuCategories = [
   "slices"
 ];
 
-window.quickMenuImage = "images/1794400404779-weekly-menu.png";
+window.quickMenuImage = "images/1795725407480-weekly-menu.png";
 
 window.useQuickMenuImage = true;
